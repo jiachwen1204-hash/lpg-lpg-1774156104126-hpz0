@@ -1,5 +1,4 @@
 import AnimateIn from '@/components/ui/AnimateIn'
-import { CheckCircle } from 'lucide-react'
 
 interface ValueItem {
   icon: string
@@ -141,7 +140,4 @@ export default function About() {
       </div>
     </section>
   )
-}
-export default function AboutSection() {
-  return <About />
 }
