@@ -138,7 +138,7 @@ export default function Hero() {
           </div>
 
           {/* Right — financial dashboard mockup */}
-          <AnimateIn delay={120} animation="scale-in" className="hidden lg:block relative">
+          <AnimateIn delay={120} direction="right" className="hidden lg:block relative">
             <div className="relative">
               {/* Glow behind card */}
               <div className="absolute -inset-6 bg-brand-500/12 blur-[80px] rounded-card-lg pointer-events-none" />
