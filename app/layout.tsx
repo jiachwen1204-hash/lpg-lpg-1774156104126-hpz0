@@ -17,14 +17,17 @@ const bodyFont = Outfit({
 })
 
 export const metadata: Metadata = {
-  title: 'Landing Page',
-  description: 'Generated landing page',
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3000'),
+  title: "Shortcut",
+  description: "Shortcut Finance is a technology-driven financial platform focused on streamlining digital payments, lending, and financial management. By combining automa",
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={`${headingFont.variable} ${bodyFont.variable}`}>
-      <body>{children}</body>
+      <body>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: `{"@context":"https://schema.org","@type":"Organization","name":"Shortcut","description":"Shortcut Finance is a technology-driven financial platform focused on streamlining digital payments, lending, and financial management. By combining automation, data intelligence, and user-centric design, we reduce friction in financial processes and unlock faster access to financial services.","email":"jiachwen99@gmail.com","address":"854 TAMPINES STREET 82\n12-227"}` }} />
+      {children}</body>
     </html>
   )
 }
