@@ -49,12 +49,12 @@ export default function CTA() {
 
       <div className="relative z-10 max-w-3xl mx-auto px-6 text-center">
         <AnimateIn>
-          <p className="inline-flex items-center gap-2 px-4 py-1.5 rounded-pill bg-brand-500/10 border border-brand-500/20 text-brand-500 text-sm font-medium mb-6">
+          <p className="inline-flex items-center gap-2 px-4 py-1.5 rounded-pill bg-brand-500/10 border border-brand-500/20 text-brand-500 text-sm font-heading font-semibold mb-6">
             <span className="w-1.5 h-1.5 rounded-full bg-brand-500 animate-pulse" />
-            Shortcut Finance
+            {CONTENT.eyebrow}
           </p>
           <h2 className="font-heading font-black text-display-xl text-content-primary leading-tight mb-6">
-            <span className="bg-clip-text text-transparent bg-gradient-to-r from-brand-400 via-content-primary to-accent bg-[length:200%_auto] animate-shimmer">
+            <span className="bg-clip-text text-transparent bg-gradient-to-r from-brand-400 via-brand-300 to-brand-400 bg-[length:200%_auto] animate-shimmer">
               {CONTENT.heading.split('.').slice(0, 1).join('.')}
             </span>
             <br />
@@ -70,7 +70,7 @@ export default function CTA() {
               <div className="absolute inset-0 bg-brand-500/40 blur-2xl rounded-pill scale-110" />
               <a
                 href={CONTENT.cta.href}
-                className="relative inline-flex items-center gap-2 px-8 py-4 font-body font-semibold bg-brand-500 text-white rounded-card hover:bg-brand-700 transition-all ease-expo-out active:scale-[0.97]"
+                className="relative inline-flex items-center gap-2 px-8 py-4 font-heading font-semibold bg-brand-500 text-white rounded-pill hover:bg-brand-600 transition-all ease-expo-out active:scale-[0.97]"
               >
                 {CONTENT.cta.label}
                 <svg
@@ -90,7 +90,7 @@ export default function CTA() {
             </div>
             <a
               href={CONTENT.secondary.href}
-              className="group px-8 py-4 font-body font-medium border border-surface-border text-content-primary rounded-card hover:border-brand-500 hover:text-brand-500 transition-all ease-expo-out"
+              className="group px-8 py-4 font-heading font-medium border border-surface-border text-content-primary rounded-pill hover:border-brand-500 hover:text-brand-500 transition-all ease-expo-out"
             >
               <span className="flex items-center gap-2">
                 {CONTENT.secondary.label}
