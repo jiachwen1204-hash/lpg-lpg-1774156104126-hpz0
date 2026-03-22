@@ -4,19 +4,14 @@ import Link from 'next/link'
 import { Menu, X } from 'lucide-react'
 import { cn } from '@/lib/utils'
 
-// @lpg: Update navLinks labels and hrefs to match the company's page type.
-// For 1-Page: use anchor links (#services, #about, #contact)
-// For 5-Pages: use real routes (/about, /services, /contact, /faq)
-// IMPORTANT: Keep this static array — only change label/href values.
-// Do NOT replace with .map() on a string array or compute hrefs dynamically.
 const navLinks = [
-  { label: 'Services', href: '#services' },
-  { label: 'About',    href: '#about'    },
-  { label: 'Contact',  href: '#contact'  },
+  { label: 'Solutions', href: '#solutions' },
+  { label: 'Platform',  href: '#platform'  },
+  { label: 'About',     href: '#about'     },
+  { label: 'Contact',   href: '#contact'    },
 ]
 
-// @lpg: Replace with real company name and CTA
-const BRAND_NAME = 'Company Name'
+const BRAND_NAME = 'Shortcut'
 const CTA = { label: 'Get Started', href: '#contact' }
 
 export default function Navbar() {
